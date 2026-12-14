@@ -1,0 +1,5 @@
+pyspark==4.3.0
+openai==3.68.0
+python-dotenv==1.2.4
+scipy==1.18.1
+matplotlib==3.11.2

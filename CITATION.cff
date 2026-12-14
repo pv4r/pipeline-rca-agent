@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usa este repositorio, cítelo así."
+type: software
+title: "pipeline-rca-agent"
+version: "1.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/pv4r/pipeline-rca-agent"
+authors:
+  - family-names: Vargas
+    given-names: Pedro
+keywords:
+  - root cause analysis
+  - data pipelines
+  - LLM agents
+  - fault injection
+  - PySpark

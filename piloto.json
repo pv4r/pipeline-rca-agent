@@ -1,0 +1,11 @@
+{
+  "semilla": 2026,
+  "descripcion": "Piloto: pipeline de ventas, categorías D1, C1 y K1, cinco casos",
+  "casos": [
+    {"variante": "D1_descuento", "fraccion": 0.3},
+    {"variante": "D1_precio", "fraccion": 0.2},
+    {"variante": "C1_filtro"},
+    {"variante": "C1_formula"},
+    {"variante": "K1_ruta"}
+  ]
+}

@@ -1,0 +1,16 @@
+# Secretos: nunca a git
+.env
+# Entorno y artefactos locales
+.venv/
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+trabajo/
+trabajo_conjunto/
+conjunto/
+runs/
+resultados_*/
+analisis/
+figuras/
